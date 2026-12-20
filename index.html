@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b101b">
   <title>NullStatBonus — World of Warcraft Addons</title>
-  <meta name="description" content="Find vendors, spot crafting materials, and save for your mount in Classic Era and WoW Forever. Building an addon? Test it with CheckThat.">
+  <meta name="description" content="Find vendors, spot crafting materials, and save for your mount in Classic Era and WoW Forever. Building an addon? Test it with Check That.">
   <link rel="icon" href="assets/compass.svg">
   <link rel="stylesheet" href="assets/hearth.css">
 </head>
@@ -69,9 +69,9 @@
     <section class="wrap" id="authors" aria-labelledby="authors-heading">
       <h2 id="authors-heading"><span class="rule"></span>For addon authors<span class="rule"></span></h2>
       <div class="addons">
-        <a class="addon check" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat#install--quick-start" data-command="/ct import" data-tour="Choose CheckThat self-test (built-in), then Start run. Follow the cards to try a test plan in game.">
+        <a class="addon check" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat#install--quick-start" data-command="/ct import" data-tour="Choose Check That self-test (built-in), then Start run. Follow the cards to try a test plan in game.">
           <img src="assets/CheckThat.png" width="64" height="64" alt="">
-          <div><span class="label">Testing toolkit</span><h3>CheckThat</h3></div>
+          <div><span class="label">Testing toolkit</span><h3>Check That</h3></div>
           <p>Run your Lua offline against two simulated clients, then guide players through checks that need the game.</p>
           <span class="action">Start testing <svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </a>
@@ -121,8 +121,9 @@
         copyButton.textContent = 'Copy'
         const repository = addon.href.split('#')[0]
         document.querySelector('#source').href = repository
-        guide.textContent = name === 'CheckThat' ? 'Offline quick start' : 'Install guide'
-        guide.href = name === 'CheckThat' ? repository + '/blob/main/docs/getting-started.md' : addon.href
+        const isToolkit = addon.classList.contains('check')
+        guide.textContent = isToolkit ? 'Offline quick start' : 'Install guide'
+        guide.href = isToolkit ? repository + '/blob/main/docs/getting-started.md' : addon.href
         document.querySelector('#feedback').hash = repository.split('/wow-')[1]
         dialog.showModal()
       })
