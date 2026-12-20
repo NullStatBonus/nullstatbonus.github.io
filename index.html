@@ -48,7 +48,7 @@
         </a>
         <a class="addon keep" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-keepthat#install--quick-start" data-command="/kt demo" data-tour="Preview the bag highlights, loot alerts, and tooltips without changing your settings.">
           <img src="assets/KeepThat.png" width="64" height="64" alt="">
-          <div><span class="label">Professions</span><h3>KeepThat</h3></div>
+          <div><span class="label">Professions</span><h3>Keep That</h3></div>
           <p>Spot crafting materials worth keeping. Hold Shift to check your stash across characters.</p>
           <span class="action">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </a>
@@ -58,16 +58,30 @@
           <p>See which spells can wait and track your savings for your level 40 and 60 mounts.</p>
           <span class="action">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></span>
         </a>
+        <article class="addon upcoming">
+          <img src="assets/SellThat.png" width="64" height="64" alt="">
+          <div><span class="label">Trading</span><h3>Sell That</h3></div>
+          <p>Compare vendor and auction prices, spot resale deals, and track your profit after fees.</p>
+          <span class="status">Coming Soon</span>
+        </article>
       </div>
     </section>
     <section class="wrap" id="authors" aria-labelledby="authors-heading">
       <h2 id="authors-heading"><span class="rule"></span>For addon authors<span class="rule"></span></h2>
-      <a class="addon check" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat#install--quick-start" data-command="/ct import" data-tour="Choose CheckThat self-test (built-in), then Start run. Follow the cards to try a test plan in game.">
-        <img src="assets/CheckThat.png" width="64" height="64" alt="">
-        <div><span class="label">Testing toolkit</span><h3>CheckThat</h3></div>
-        <p>Run your Lua offline against two simulated clients, then guide players through checks that need the game.</p>
-        <span class="action">Start testing <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-      </a>
+      <div class="addons">
+        <a class="addon check" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat#install--quick-start" data-command="/ct import" data-tour="Choose CheckThat self-test (built-in), then Start run. Follow the cards to try a test plan in game.">
+          <img src="assets/CheckThat.png" width="64" height="64" alt="">
+          <div><span class="label">Testing toolkit</span><h3>CheckThat</h3></div>
+          <p>Run your Lua offline against two simulated clients, then guide players through checks that need the game.</p>
+          <span class="action">Start testing <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <article class="addon upcoming">
+          <img src="assets/LibThatThat.png" width="64" height="64" alt="">
+          <div><span class="label">UX library</span><h3>Lib That That</h3></div>
+          <p>Build a consistent experience across your entire addon, from menus and charts to guided tutorials.</p>
+          <span class="status">Coming Soon</span>
+        </article>
+      </div>
     </section>
   </main>
   <footer class="wrap">
@@ -94,7 +108,7 @@
     const code = dialog.querySelector('code')
     const copyButton = dialog.querySelector('.command button')
     const guide = document.querySelector('#guide')
-    for (const addon of document.querySelectorAll('.addon')) {
+    for (const addon of document.querySelectorAll('a.addon')) {
       if (dialog.showModal) addon.setAttribute('aria-haspopup', 'dialog')
       addon.addEventListener('click', event => {
         if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
