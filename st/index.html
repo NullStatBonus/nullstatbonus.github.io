@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>SellThat — Safe Merchant &amp; Auction House Trading · NullStatBonus</title>
+  <meta name="description" content="Decide what to vendor, what to auction, and what to buy for resale after fees and deposits in Classic Era and WoW Forever.">
+  <link rel="icon" href="../assets/compass.svg">
+  <link rel="stylesheet" href="../assets/showcase.css">
+</head>
+<body class="theme-sell">
+  <a class="skip" href="#workflows-heading">Skip to features</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/compass.svg" alt="">
+        <span>NullStatBonus</span>
+        <span class="sep">/</span>
+        <span class="sub">SellThat</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="../#players">Player addons</a>
+        <a href="../#authors">For authors</a>
+        <a href="../feedback.html">Feedback</a>
+        <a class="gh" aria-label="SellThat on GitHub" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-sellthat">
+          <img src="../assets/github.svg" alt=""><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="rule"></span>Trading · Classic Era &amp; WoW Forever</p>
+        <div class="hero-head">
+          <img class="addon-icon" src="../assets/SellThat.png" width="64" height="64" alt="">
+          <h1>Sell smarter.<br><em>Keep the profit.</em></h1>
+        </div>
+        <p class="intro">
+          Compare vendor payouts and auction proceeds after fees, deposits, and price traps. Run
+          <strong>Vendors</strong> and <strong>Auction House</strong> modes independently or together,
+          with verified receipts and realized gold tracking.
+        </p>
+        <div class="cta-row">
+          <!-- TODO: Replace with CurseForge URL once SellThat is published -->
+          <span class="btn pending" aria-disabled="true" title="CurseForge listing coming soon">Install on CurseForge (Coming Soon)</span>
+          <!-- TODO: Replace with Wago URL once SellThat is published -->
+          <span class="btn pending" aria-disabled="true" title="Wago Addons listing coming soon">Install on Wago (Coming Soon)</span>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-sellthat"><img src="../assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <div class="cmd-strip">
+          <span>Open in game:</span>
+          <code>/st</code>
+          <span>or toggle modes in</span>
+          <code>/st settings</code>
+        </div>
+        <div class="pills">
+          <a class="pill" href="#merchant">Merchant Review</a>
+          <a class="pill" href="#bags">Today &amp; Bag Selling</a>
+          <a class="pill" href="#flips">Market Flips &amp; Vendor Deals</a>
+          <a class="pill" href="#finance">Finance &amp; Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="workflows-heading">
+      <h2 class="section-head" id="workflows-heading">
+        <span class="rule"></span>Key Player Workflows<span class="rule"></span>
+      </h2>
+
+      <div class="grid">
+        <article class="card companion" id="merchant">
+          <div class="copy">
+            <span class="label">Vendors Mode · Verified Receipts</span>
+            <h3>Docked Merchant Sale Review</h3>
+            <p>
+              Four focused tabs beside the merchant frame—<strong>Junk</strong>, <strong>Profitable</strong>,
+              <strong>Held</strong>, and <strong>Sold</strong>—let you clear safe vendor stacks in one place.
+              SellThat confirms every empty slot and exact gold payout before logging a sale, and honors
+              KeepThat locks automatically.
+            </p>
+            <div class="apis">
+              <code>Junk Auto-Sell (Opt-In)</code>
+              <code>KeepThat Locks</code>
+              <code>Visit Receipts</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Merchant Sale Review in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Merchant Sale Review Panel</span>
+            <span class="slot-desc">Docked beside MerchantFrame showing Junk, Profitable, Held, and Sold tabs with verified payout totals.</span>
+            <span class="slot-file">st/images/merchant-review.png</span>
+          </div>
+        </article>
+
+        <article class="card charts" id="bags">
+          <div class="copy">
+            <span class="label">Auction House Mode · Your Bags</span>
+            <h3>Today Plan &amp; Bag Staging</h3>
+            <p>
+              Open <code>/st</code> to a <strong>Today</strong> plan comparing bag sales, vendor deals, and resales.
+              SellThat filters outlier listings using median and MAD trends, deducts auction cuts and deposit burn,
+              and stages stacks straight into Auctionator Selling for your confirmation.
+            </p>
+            <div class="apis">
+              <code>/st scan</code>
+              <code>Auctionator Staging</code>
+              <code>Outlier Defense</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Today Plan and Bag Selling in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Today Plan &amp; Bag Selling</span>
+            <span class="slot-desc">Report window comparing bag stacks against daily trends after AH fees with Auctionator stage actions.</span>
+            <span class="slot-file">st/images/today-and-sell.png</span>
+          </div>
+        </article>
+
+        <article class="card alerts" id="flips">
+          <div class="copy">
+            <span class="label">Buy to Resell &amp; Buy to Vendor</span>
+            <h3>Guarded Flips &amp; Vendor Arbitrage</h3>
+            <p>
+              Spot undervalued listings guarded against falling markets, supply walls, 7-day floors, and
+              single-item concentration caps—plus items priced below NPC vendor value and curated
+              limited-stock NPC recipes (<code>/st npc</code>).
+            </p>
+            <div class="apis">
+              <code>/st quickscan</code>
+              <code>/st list</code>
+              <code>/st npc</code>
+              <code>/st macro</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Market Flips and Buy to Vendor in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Buy to Resell &amp; Vendor Deals</span>
+            <span class="slot-desc">Flip candidates with margin checks, concentration caps, and Auctionator shopping list export.</span>
+            <span class="slot-file">st/images/market-flips.png</span>
+          </div>
+        </article>
+
+        <article class="card charts" id="finance">
+          <div class="copy">
+            <span class="label">Realized Gold · Cross-Character</span>
+            <h3>Finance Ledger &amp; Realm Portfolio</h3>
+            <p>
+              Compare vendor and auction income side by side from real <code>GetMoney</code> changes and
+              seller mail invoices. Track projected versus realized profit by strategy, review realm net worth
+              across alts, or sync 90-day offline history with <strong>SellThat Companion</strong>.
+            </p>
+            <div class="apis">
+              <code>/st portfolio</code>
+              <code>/st history</code>
+              <code>SellThat Companion</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Finance Ledger and Portfolio in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Finance Ledger &amp; Portfolio</span>
+            <span class="slot-desc">Daily gold-by-source chart comparing vendor and auction profit with realized invoice matching.</span>
+            <span class="slot-file">st/images/finance-ledger.png</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="highlights">
+        <div class="hi">
+          <h3>Two Independent Modes</h3>
+          <p>Run Vendors only, Auction House only, or both together from <code>/st settings</code> without losing saved preferences.</p>
+        </div>
+        <div class="hi">
+          <h3>Conservative Math</h3>
+          <p>Fees round up, projected prices round down, missing values stay unknown instead of zero, and a single bait listing never fools the check.</p>
+        </div>
+        <div class="hi">
+          <h3>Works With Your Suite</h3>
+          <p>Standalone at merchants, and integrates seamlessly with Auctionator, KeepThat protections, and the optional SellThat Companion app.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>NullStatBonus · SellThat</span>
+      <span class="footer-links">
+        <a href="../">All Addons</a>
+        <a href="../feedback.html">Feedback</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-sellthat">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

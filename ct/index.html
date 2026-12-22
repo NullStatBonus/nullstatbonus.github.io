@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>CheckThat — Offline &amp; In-Game WoW Addon Testing · NullStatBonus</title>
+  <meta name="description" content="Run your WoW addon Lua offline against simulated Classic Era and WoW Forever clients, verify UI in a browser, and guide players through live in-game checks.">
+  <link rel="icon" href="../assets/compass.svg">
+  <link rel="stylesheet" href="../assets/showcase.css">
+</head>
+<body class="theme-check">
+  <a class="skip" href="#workflows-heading">Skip to features</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/compass.svg" alt="">
+        <span>NullStatBonus</span>
+        <span class="sep">/</span>
+        <span class="sub">CheckThat</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="../#players">Player addons</a>
+        <a href="../#authors">For authors</a>
+        <a href="../feedback.html#checkthat">Feedback</a>
+        <a class="gh" aria-label="CheckThat on GitHub" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat">
+          <img src="../assets/github.svg" alt=""><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="rule"></span>Testing Toolkit · Classic Era &amp; WoW Forever</p>
+        <div class="hero-head">
+          <img class="addon-icon" src="../assets/CheckThat.png" width="64" height="64" alt="">
+          <h1>Test before you log in.<br><em>Verify what needs the game.</em></h1>
+        </div>
+        <p class="intro">
+          Run your Lua offline against simulated <strong>Classic Era</strong> and <strong>WoW Forever</strong>
+          clients (99.98% weighted addon API coverage), inspect rendered frames in Chromium, and guide
+          players through structured in-game test plans with automatic evidence checks.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1824610">Install on CurseForge</a>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://addons.wago.io/addons/qGYB3eNg">Install on Wago</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat"><img src="../assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <div class="cmd-strip">
+          <span>Try the built-in self-test in game:</span>
+          <code>/ct import</code>
+          <span>then pick</span>
+          <code>CheckThat self-test</code>
+        </div>
+        <div class="pills">
+          <a class="pill" href="#card">Guided Step Card</a>
+          <a class="pill" href="#tracker">Categories &amp; Auto Evidence</a>
+          <a class="pill" href="#offline">Offline Dual-Client CLI</a>
+          <a class="pill" href="#visual">Visual Checks &amp; Export</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="workflows-heading">
+      <h2 class="section-head" id="workflows-heading">
+        <span class="rule"></span>Key Testing Workflows<span class="rule"></span>
+      </h2>
+
+      <div class="grid">
+        <article class="card check" id="card">
+          <div class="copy">
+            <span class="label">In-Game Test Runner</span>
+            <h3>Guided Step-by-Step Checklist Card</h3>
+            <p>
+              Import a <code>!CT1!</code> plan string or the built-in self-test with <code>/ct import</code>.
+              Follow one clear step at a time with copyable commands, a combat-safe <strong>Run</strong> button,
+              undo/back/next navigation, and reload-safe progress that survives <code>/reload</code> and logouts.
+            </p>
+            <div class="apis">
+              <code>/ct import</code>
+              <code>Reload-Safe Runs</code>
+              <code>Combat-Safe Run</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Guided Step Card in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">In-Game Checklist Step Card</span>
+            <span class="slot-desc">Active CheckThat step card showing a live test instruction, copyable command, automatic check status, and Pass/Fail controls.</span>
+            <span class="slot-file">ct/images/step-card.png</span>
+          </div>
+        </article>
+
+        <article class="card trackers" id="tracker">
+          <div class="copy">
+            <span class="label">Background Verification</span>
+            <h3>Automatic Evidence &amp; Categories Tracker</h3>
+            <p>
+              Background checks finish automatically while you play—verifying debug log sequences, typed
+              addon facts (<code>CheckThat.Report</code>), entry points, live game state, Lua errors, and blocked
+              actions. Open <code>/ct tracker</code> to jump between categories or rerun steps.
+            </p>
+            <div class="apis">
+              <code>/ct tracker</code>
+              <code>CheckThat.Report</code>
+              <code>Lua Error Capture</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Categories Tracker in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Categories Tracker &amp; Run Review</span>
+            <span class="slot-desc">Expanded /ct tracker showing category pass/open counts alongside the step results review panel.</span>
+            <span class="slot-file">ct/images/categories-tracker.png</span>
+          </div>
+        </article>
+
+        <article class="card check" id="offline">
+          <div class="copy">
+            <span class="label">CLI &amp; CI · Zero WoW Client Needed</span>
+            <h3>Offline Dual-Client Lua Testing</h3>
+            <p>
+              Load both TOCs in LuaJIT, simulate events, timers, combat, and reloads, and catch Classic Era
+              versus WoW Forever API splits before shipping. Require named scenarios in CI and load pinned
+              Blizzard UI sources to test real frame interactions.
+            </p>
+            <div class="apis">
+              <code>ct test</code>
+              <code>99.98% API Coverage</code>
+              <code>Era + Forever CI</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Offline CLI output screenshot">
+            <span class="slot-badge">Screenshot / Render Needed</span>
+            <span class="slot-title">Offline Dual-Client CLI Report</span>
+            <span class="slot-desc">Terminal output of ct test showing Classic Era vs. WoW Forever pass/fail results and reload persistence checks.</span>
+            <span class="slot-file">ct/images/offline-cli.png</span>
+          </div>
+        </article>
+
+        <article class="card collections" id="visual">
+          <div class="copy">
+            <span class="label">Browser Rendering &amp; Run Sharing</span>
+            <h3>Visual Testing &amp; Copyable Exports</h3>
+            <p>
+              Catch clipped labels, covered buttons, and missed clicks offline by rendering your addon UI in
+              Chromium with <code>ct test --render</code>. After a live playtest, run <code>/ct export</code>
+              to share a compact, verifiable results string for review.
+            </p>
+            <div class="apis">
+              <code>ct test --render</code>
+              <code>/ct export</code>
+              <code>Agent Skills</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Visual Review and Export screenshot">
+            <span class="slot-badge">Screenshot / Render Needed</span>
+            <span class="slot-title">Browser Visual Preview &amp; Export</span>
+            <span class="slot-desc">Rendered addon frame verification in Chromium alongside the /ct export results dialog.</span>
+            <span class="slot-file">ct/images/visual-review.png</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="highlights">
+        <div class="hi">
+          <h3>Two Clients, One Suite</h3>
+          <p>Verifies both Classic Era and WoW Forever side by side so client-specific API splits never surprise players.</p>
+        </div>
+        <div class="hi">
+          <h3>Never Plays for You</h3>
+          <p>Every in-game action remains a real player click or keypress—100% compliant with Blizzard combat and macro rules.</p>
+        </div>
+        <div class="hi">
+          <h3>Built for CI &amp; AI Agents</h3>
+          <p>Ships with an offline CLI, GitHub Actions workflow support, and ready-to-use <code>ct-test-plan</code> and <code>ct-verify</code> agent skills.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>NullStatBonus · CheckThat (MIT)</span>
+      <span class="footer-links">
+        <a href="../">All Addons</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat/blob/main/docs/getting-started.md">Quick Start</a>
+        <a href="../feedback.html#checkthat">Feedback</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

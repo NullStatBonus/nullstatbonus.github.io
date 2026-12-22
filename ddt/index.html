@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>Don’t Do That — Save Gold for Your Mount · NullStatBonus</title>
+  <meta name="description" content="See which trainer spells can wait, guard against gold traps, and track your savings for your level 40 and 60 mounts in Classic Era and WoW Forever.">
+  <link rel="icon" href="../assets/compass.svg">
+  <link rel="stylesheet" href="../assets/showcase.css">
+</head>
+<body class="theme-save">
+  <a class="skip" href="#workflows-heading">Skip to features</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/compass.svg" alt="">
+        <span>NullStatBonus</span>
+        <span class="sep">/</span>
+        <span class="sub">Don’t Do That</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="../#players">Player addons</a>
+        <a href="../#authors">For authors</a>
+        <a href="../feedback.html#dontdothat">Feedback</a>
+        <a class="gh" aria-label="Don’t Do That on GitHub" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-dontdothat">
+          <img src="../assets/github.svg" alt=""><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="rule"></span>Gold Saving · Classic Era &amp; WoW Forever</p>
+        <div class="hero-head">
+          <img class="addon-icon" src="../assets/DontDoThat.png" width="64" height="64" alt="">
+          <h1>Your trainer wants your gold.<br><em>Your mount needs it more.</em></h1>
+        </div>
+        <p class="intro">
+          Keep your leveling gold on track for your <strong>level 40</strong> and <strong>level 60</strong> mounts.
+          Don’t Do That flags skippable trainer spells for all nine classes, pauses before impulse purchases,
+          and retires automatically the moment you buy your mount.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1766476">Install on CurseForge</a>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://addons.wago.io/addons/mKOa0DNx">Install on Wago</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-dontdothat"><img src="../assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <div class="cmd-strip">
+          <span>Take a 40-second tour in game:</span>
+          <code>/ddt demo</code>
+          <span>(never buys anything)</span>
+        </div>
+        <div class="pills">
+          <a class="pill" href="#trainer">Trainer Spell Marks</a>
+          <a class="pill" href="#guard">Shopping &amp; Gold-Sink Guard</a>
+          <a class="pill" href="#mount">Mount Fund Tracker</a>
+          <a class="pill" href="#modes">Strictness &amp; Alerts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="workflows-heading">
+      <h2 class="section-head" id="workflows-heading">
+        <span class="rule"></span>Key Player Workflows<span class="rule"></span>
+      </h2>
+
+      <div class="grid">
+        <article class="card alerts" id="trainer">
+          <div class="copy">
+            <span class="label">All 9 Classes · Spec-Aware</span>
+            <h3>Skip Spells You Don’t Need Yet</h3>
+            <p>
+              Visit your class trainer and spot colored <strong>(i)</strong> marks beside skippable ranks:
+              <strong>Red</strong> (save your gold), <strong>Gold</strong> (not worth it yet), and
+              <strong>Blue</strong> (optional utility). Adapts to your talents, accounts for Warlock grimoires,
+              and adds a Recommended filter right in the trainer menu.
+            </p>
+            <div class="apis">
+              <code>Red / Gold / Blue Marks</code>
+              <code>Talent Detection</code>
+              <code>Recommended Filter</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Don't Do That Trainer Marks in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Class Trainer Spell Marks</span>
+            <span class="slot-desc">Class trainer window showing colored (i) marks and pinned tooltip explaining why a spell rank can wait and what it costs.</span>
+            <span class="slot-file">ddt/images/trainer-marks.png</span>
+          </div>
+        </article>
+
+        <article class="card alerts" id="guard">
+          <div class="copy">
+            <span class="label">Vendors, AH &amp; Hidden Sinks</span>
+            <h3>Pause Before You Overspend</h3>
+            <p>
+              Watches 13 vendor and Auction House categories plus bank slots, Hunter stable slots, COD mail,
+              talent resets, and first non-gathering professions. Shows how long it takes to earn that gold back
+              and how much stays in your mount fund—with one-click <strong>Buy anyway</strong> or
+              <strong>Always Allow</strong>.
+            </p>
+            <div class="apis">
+              <code>13 Shopping Categories</code>
+              <code>One-Click Always Allow</code>
+              <code>Earn-Back Estimate</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Don't Do That Spending Guard in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Spending Guard Confirmation</span>
+            <span class="slot-desc">Warning dialog showing purchase cost, mount fund impact, earn-back time, and Buy Anyway / Always Allow buttons.</span>
+            <span class="slot-file">ddt/images/spending-guard.png</span>
+          </div>
+        </article>
+
+        <article class="card charts" id="mount">
+          <div class="copy">
+            <span class="label">Level 40 &amp; Level 60 Goals</span>
+            <h3>Track Your Mount Fund &amp; Savings</h3>
+            <p>
+              Tracks exact mount goals—including Paladin Charger and Warlock Dreadsteed quest costs plus
+              Honored reputation and Classic Era PvP rank 3 discounts. Keeps an honest tally of gold saved
+              by waiting and preserves your final total after you buy your mount.
+            </p>
+            <div class="apis">
+              <code>Class &amp; Discount Aware</code>
+              <code>Savings Tally</code>
+              <code>Auto-Retires at Mount</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Don't Do That Mount Fund Progress in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Mount Fund Progress &amp; Savings Tally</span>
+            <span class="slot-desc">Home settings view displaying level 40/60 mount progress bar, discount adjustments, and cumulative gold saved.</span>
+            <span class="slot-file">ddt/images/mount-progress.png</span>
+          </div>
+        </article>
+
+        <article class="card companion" id="modes">
+          <div class="copy">
+            <span class="label">You Choose How Strict</span>
+            <h3>Quiet Marks or Full Guard</h3>
+            <p>
+              Switch anytime between <strong>Mark only</strong> (quiet trainer icons, zero popups),
+              <strong>Ask before buying</strong> (default), or <strong>Ask about everything</strong>. Pick
+              a compact movable Toast or classic Warning banner, custom sounds, and try <code>/ddt demo</code>
+              for a 40-second walkthrough.
+            </p>
+            <div class="apis">
+              <code>/ddt</code>
+              <code>/ddt demo</code>
+              <code>/ddt revision</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Don't Do That Strictness Modes and Alerts in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Strictness Modes &amp; Movable Toast</span>
+            <span class="slot-desc">Choice cards for Mark Only vs. Ask Before Buying alongside a compact Toast alert preview.</span>
+            <span class="slot-file">ddt/images/settings-modes.png</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="highlights">
+        <div class="hi">
+          <h3>Asks, Never Blocks</h3>
+          <p>Every warning lets you click <strong>Buy anyway</strong> or mark consumables with one-click <strong>Always Allow</strong>.</p>
+        </div>
+        <div class="hi">
+          <h3>Every Class &amp; Language</h3>
+          <p>Covers all nine Classic classes using game spell IDs so trainer marks work in every client language.</p>
+        </div>
+        <div class="hi">
+          <h3>Auto-Retires at Your Mount</h3>
+          <p>The moment you buy your level 40 or 60 mount, every warning turns off automatically and preserves your savings tally.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>NullStatBonus · Don’t Do That (MIT)</span>
+      <span class="footer-links">
+        <a href="../">All Addons</a>
+        <a href="../feedback.html#dontdothat">Feedback</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-dontdothat">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

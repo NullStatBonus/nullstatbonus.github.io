@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>Closest Vendor — Instant Vendor &amp; Trainer Routing · NullStatBonus</title>
+  <meta name="description" content="Follow a waypoint to the nearest friendly vendor, trainer, or auctioneer when gear wears down, bags fill up, or supplies run low in Classic Era and WoW Forever.">
+  <link rel="icon" href="../assets/compass.svg">
+  <link rel="stylesheet" href="../assets/showcase.css">
+</head>
+<body class="theme-vendor">
+  <a class="skip" href="#workflows-heading">Skip to features</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/compass.svg" alt="">
+        <span>NullStatBonus</span>
+        <span class="sep">/</span>
+        <span class="sub">Closest Vendor</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="../#players">Player addons</a>
+        <a href="../#authors">For authors</a>
+        <a href="../feedback.html#closestvendor">Feedback</a>
+        <a class="gh" aria-label="Closest Vendor on GitHub" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-closestvendor">
+          <img src="../assets/github.svg" alt=""><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="rule"></span>Navigation · Classic Era &amp; WoW Forever</p>
+        <div class="hero-head">
+          <img class="addon-icon" src="../assets/ClosestVendor.png" width="64" height="64" alt="">
+          <h1>Nearest vendor.<br><em>Right when you need it.</em></h1>
+        </div>
+        <p class="intro">
+          Never waste a trip or tab out looking for a repair anvil or reagent seller again. Closest Vendor
+          watches durability, bag space, ammo, reagents, food, water, and profession caps—and routes you to
+          the closest friendly NPC in one click.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1787879">Install on CurseForge</a>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://addons.wago.io/addons/v63Q1oGb">Install on Wago</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-closestvendor"><img src="../assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <div class="cmd-strip">
+          <span>Try a guided route in game:</span>
+          <code>/cvn demo</code>
+          <span>(restores your previous waypoint)</span>
+        </div>
+        <div class="pills">
+          <a class="pill" href="#prompts">Need Detection</a>
+          <a class="pill" href="#hud">Status HUD &amp; Alternatives</a>
+          <a class="pill" href="#restock">Restock &amp; Supply Search</a>
+          <a class="pill" href="#waypoints">Waypoints &amp; Discovery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="workflows-heading">
+      <h2 class="section-head" id="workflows-heading">
+        <span class="rule"></span>Key Player Workflows<span class="rule"></span>
+      </h2>
+
+      <div class="grid">
+        <article class="card trackers" id="prompts">
+          <div class="copy">
+            <span class="label">Asks First · Asks Once</span>
+            <h3>Automatic Need Detection</h3>
+            <p>
+              Triggers a clean one-click prompt when durability drops below 20%, free bag slots hit 2,
+              ammo or reagents run low, food/water or pet food runs out, or a profession approaches its skill cap.
+              Saying no silences that alert until the need resets—and prompts always wait out of combat and dungeons.
+            </p>
+            <div class="apis">
+              <code>Durability &amp; Bags</code>
+              <code>Ammo &amp; Reagents</code>
+              <code>Profession Trainers</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Closest Vendor Need Prompt in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">One-Click Vendor Prompt &amp; Toast</span>
+            <span class="slot-desc">Out-of-combat prompt offering a route to the nearest friendly repair or supply vendor with Set Waypoint and Dismiss actions.</span>
+            <span class="slot-file">cvn/images/need-prompt.png</span>
+          </div>
+        </article>
+
+        <article class="card trackers" id="hud">
+          <div class="copy">
+            <span class="label">OLED-Friendly · Minimalist</span>
+            <h3>Compact Status HUD &amp; Alternatives</h3>
+            <p>
+              Keep a pure-black, borderless status window on screen—adjustable down to 0% transparent background.
+              Click any row to route straight to the nearest eligible NPC, or click the arrow to compare up to
+              four nearby vendors before setting your waypoint.
+            </p>
+            <div class="apis">
+              <code>/cvn hud lock</code>
+              <code>Compare 4 Vendors</code>
+              <code>0% Transparent HUD</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Closest Vendor Status HUD in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Status Window &amp; Alternative Vendors</span>
+            <span class="slot-desc">Compact Status HUD with Low warnings beside the expanded Other Vendors picker listing four nearby stops.</span>
+            <span class="slot-file">cvn/images/status-hud.png</span>
+          </div>
+        </article>
+
+        <article class="card companion" id="restock">
+          <div class="copy">
+            <span class="label">Hunters, Casters &amp; Healers</span>
+            <h3>Auto-Restock &amp; Supply Search</h3>
+            <p>
+              Refills Hunter quivers and ammo pouches automatically at merchants (or asks first with
+              <code>/cvn buy ask</code>), optionally restocks class reagents, tracks pet diets in any language,
+              reminds Mages and Warlocks to conjure, and locates any item with <code>/cvn find &lt;item&gt;</code>.
+            </p>
+            <div class="apis">
+              <code>/cvn find Moonberry Juice</code>
+              <code>Ammo Auto-Refill</code>
+              <code>Conjure Reminders</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Closest Vendor Restock and Supply Search in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Restock Settings &amp; Supply Finder</span>
+            <span class="slot-desc">Settings Restock page for Ammo, Reagents, and Supplies alongside a /cvn find result listing nearest sellers.</span>
+            <span class="slot-file">cvn/images/restock-search.png</span>
+          </div>
+        </article>
+
+        <article class="card charts" id="waypoints">
+          <div class="copy">
+            <span class="label">~900 Built-In Vendors + Learning</span>
+            <h3>Works With Your Waypoint Setup</h3>
+            <p>
+              Routes seamlessly through <strong>TomTom</strong>, <strong>WaypointUI</strong>, or the built-in map
+              pin—and skips hostile or opposite-faction NPCs automatically. Learns every vendor, trainer, and
+              auctioneer you visit across your account, and pulls WoW Forever new-zone data from
+              <strong>NorgannonDB</strong> when installed.
+            </p>
+            <div class="apis">
+              <code>/cvn nav auto</code>
+              <code>TomTom &amp; WaypointUI</code>
+              <code>NorgannonDB Support</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for Closest Vendor Waypoint Route in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Active Waypoint Route</span>
+            <span class="slot-desc">World map or directional TomTom/WaypointUI arrow pointing directly to the closest friendly vendor across or within the zone.</span>
+            <span class="slot-file">cvn/images/waypoint-route.png</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="highlights">
+        <div class="hi">
+          <h3>Respects Your Gameplay</h3>
+          <p>Stays quiet during combat, death, dungeons, raids, and battlegrounds—holding alerts until you step back outside.</p>
+        </div>
+        <div class="hi">
+          <h3>Learns Every Stop</h3>
+          <p>Ships with ~900 verified vendors and expands automatically every time you visit a vendor, trainer, or auctioneer.</p>
+        </div>
+        <div class="hi">
+          <h3>Shared Profiles &amp; Audio</h3>
+          <p>Share thresholds, HUD placement, and sound channel settings across characters with <code>/cvn settings profiles</code>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>NullStatBonus · Closest Vendor (MIT)</span>
+      <span class="footer-links">
+        <a href="../">All Addons</a>
+        <a href="../feedback.html#closestvendor">Feedback</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-closestvendor">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

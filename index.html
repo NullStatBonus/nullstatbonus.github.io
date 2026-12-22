@@ -40,46 +40,86 @@
     <section class="wrap" id="players" aria-labelledby="players-heading">
       <h2 id="players-heading"><span class="rule"></span>Player addons<span class="rule"></span></h2>
       <div class="addons">
-        <a class="addon vendor" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-closestvendor#install--quick-start" data-command="/cvn demo" data-tour="Try a guided route and see how prompts work. Your previous waypoint returns when the demo ends.">
+        <article class="addon vendor">
           <img src="assets/ClosestVendor.png" width="64" height="64" alt="">
-          <div><span class="label">Navigation</span><h3>Closest Vendor</h3></div>
+          <div><span class="label">Navigation</span><h3><a href="cvn/">Closest Vendor</a></h3></div>
           <p>Follow a waypoint to the nearest friendly vendor or trainer who has what you need.</p>
-          <span class="action">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-        <a class="addon keep" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-keepthat#install--quick-start" data-command="/kt demo" data-tour="Preview the bag highlights, loot alerts, and tooltips without changing your settings.">
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">View showcase <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <a target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1787879">CurseForge</a>
+              <a target="_blank" rel="noopener" href="https://addons.wago.io/addons/v63Q1oGb">Wago</a>
+              <button type="button" class="try-btn" data-name="Closest Vendor" data-repo="https://github.com/NullStatBonus/wow-closestvendor" data-command="/cvn demo" data-tour="Try a guided route and see how prompts work. Your previous waypoint returns when the demo ends.">Try</button>
+            </div>
+          </div>
+        </article>
+        <article class="addon keep">
           <img src="assets/KeepThat.png" width="64" height="64" alt="">
-          <div><span class="label">Professions</span><h3>Keep That</h3></div>
+          <div><span class="label">Professions</span><h3><a href="kt/">Keep That</a></h3></div>
           <p>Spot crafting materials worth keeping. Hold Shift to check your stash across characters.</p>
-          <span class="action">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-        <a class="addon save" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-dontdothat#install--quick-start" data-command="/ddt demo" data-tour="Take a 40-second tour of the spending warnings. The demo never buys anything.">
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">View showcase <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <a target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1807741">CurseForge</a>
+              <a target="_blank" rel="noopener" href="https://addons.wago.io/addons/Q6aqVg6W">Wago</a>
+              <button type="button" class="try-btn" data-name="Keep That" data-repo="https://github.com/NullStatBonus/wow-keepthat" data-command="/kt demo" data-tour="Preview the bag highlights, loot alerts, and tooltips without changing your settings.">Try</button>
+            </div>
+          </div>
+        </article>
+        <article class="addon save">
           <img src="assets/DontDoThat.png" width="64" height="64" alt="">
-          <div><span class="label">Gold saving</span><h3>Don’t Do That</h3></div>
+          <div><span class="label">Gold saving</span><h3><a href="ddt/">Don’t Do That</a></h3></div>
           <p>See which spells can wait and track your savings for your level 40 and 60 mounts.</p>
-          <span class="action">Get started <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-        <article class="addon upcoming">
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">View showcase <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <a target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1766476">CurseForge</a>
+              <a target="_blank" rel="noopener" href="https://addons.wago.io/addons/mKOa0DNx">Wago</a>
+              <button type="button" class="try-btn" data-name="Don’t Do That" data-repo="https://github.com/NullStatBonus/wow-dontdothat" data-command="/ddt demo" data-tour="Take a 40-second tour of the spending warnings. The demo never buys anything.">Try</button>
+            </div>
+          </div>
+        </article>
+        <article class="addon sell">
           <img src="assets/SellThat.png" width="64" height="64" alt="">
-          <div><span class="label">Trading</span><h3>Sell That</h3></div>
+          <div><span class="label">Trading</span><h3><a href="st/">Sell That</a></h3></div>
           <p>Compare vendor and auction prices, spot resale deals, and track your profit after fees.</p>
-          <span class="status">Coming Soon</span>
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">Preview <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <span class="badge-soon">Coming Soon</span>
+              <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-sellthat">GitHub</a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
     <section class="wrap" id="authors" aria-labelledby="authors-heading">
       <h2 id="authors-heading"><span class="rule"></span>For addon authors<span class="rule"></span></h2>
       <div class="addons">
-        <a class="addon check" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-checkthat#install--quick-start" data-command="/ct import" data-tour="Choose Check That self-test (built-in), then Start run. Follow the cards to try a test plan in game.">
+        <article class="addon check">
           <img src="assets/CheckThat.png" width="64" height="64" alt="">
-          <div><span class="label">Testing toolkit</span><h3>Check That</h3></div>
+          <div><span class="label">Testing toolkit</span><h3><a href="ct/">Check That</a></h3></div>
           <p>Run your Lua offline against two simulated clients, then guide players through checks that need the game.</p>
-          <span class="action">Start testing <svg aria-hidden="true"><use href="#arrow"/></svg></span>
-        </a>
-        <article class="addon upcoming">
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">View showcase <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <a target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1824610">CurseForge</a>
+              <a target="_blank" rel="noopener" href="https://addons.wago.io/addons/qGYB3eNg">Wago</a>
+              <button type="button" class="try-btn" data-name="Check That" data-repo="https://github.com/NullStatBonus/wow-checkthat" data-command="/ct import" data-tour="Choose Check That self-test (built-in), then Start run. Follow the cards to try a test plan in game." data-toolkit="true">Try</button>
+            </div>
+          </div>
+        </article>
+        <article class="addon ltt">
           <img src="assets/LibThatThat.png" width="64" height="64" alt="">
-          <div><span class="label">UX library</span><h3>Lib That That</h3></div>
+          <div><span class="label">UX library</span><h3><a href="ltt/">Lib That That</a></h3></div>
           <p>Build a consistent experience across your entire addon, from menus and charts to guided tutorials.</p>
-          <span class="status">Coming Soon</span>
+          <div class="card-foot">
+            <span class="action" aria-hidden="true">View showcase <svg><use href="#arrow"/></svg></span>
+            <div class="quick-links">
+              <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-libthatthat/blob/main/docs/guide/getting-started.md">Quickstart</a>
+              <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-libthatthat">GitHub</a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
@@ -108,22 +148,21 @@
     const code = dialog.querySelector('code')
     const copyButton = dialog.querySelector('.command button')
     const guide = document.querySelector('#guide')
-    for (const addon of document.querySelectorAll('a.addon')) {
-      if (dialog.showModal) addon.setAttribute('aria-haspopup', 'dialog')
-      addon.addEventListener('click', event => {
-        if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
-        event.preventDefault()
-        const name = addon.querySelector('h3').textContent
+    for (const btn of document.querySelectorAll('.try-btn')) {
+      if (dialog.showModal) btn.setAttribute('aria-haspopup', 'dialog')
+      btn.addEventListener('click', () => {
+        if (!dialog.showModal) return
+        const name = btn.dataset.name
+        const repository = btn.dataset.repo
         document.querySelector('#title').textContent = 'Try ' + name
         document.querySelector('#name').textContent = name
-        document.querySelector('#tour').textContent = addon.dataset.tour
-        code.textContent = addon.dataset.command
+        document.querySelector('#tour').textContent = btn.dataset.tour
+        code.textContent = btn.dataset.command
         copyButton.textContent = 'Copy'
-        const repository = addon.href.split('#')[0]
         document.querySelector('#source').href = repository
-        const isToolkit = addon.classList.contains('check')
+        const isToolkit = btn.dataset.toolkit === 'true'
         guide.textContent = isToolkit ? 'Offline quick start' : 'Install guide'
-        guide.href = isToolkit ? repository + '/blob/main/docs/getting-started.md' : addon.href
+        guide.href = isToolkit ? repository + '/blob/main/docs/getting-started.md' : repository + '#install--quick-start'
         document.querySelector('#feedback').hash = repository.split('/wow-')[1]
         dialog.showModal()
       })

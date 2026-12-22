@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>KeepThat — Know What to Hoard &amp; Sell · NullStatBonus</title>
+  <meta name="description" content="Spot crafting materials for endgame recipes and 1-300 profession leveling. Hold Shift to check your stash across characters in Classic Era and WoW Forever.">
+  <link rel="icon" href="../assets/compass.svg">
+  <link rel="stylesheet" href="../assets/showcase.css">
+</head>
+<body class="theme-keep">
+  <a class="skip" href="#workflows-heading">Skip to features</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/compass.svg" alt="">
+        <span>NullStatBonus</span>
+        <span class="sep">/</span>
+        <span class="sub">KeepThat</span>
+      </a>
+      <nav aria-label="Site navigation">
+        <a href="../#players">Player addons</a>
+        <a href="../#authors">For authors</a>
+        <a href="../feedback.html#keepthat">Feedback</a>
+        <a class="gh" aria-label="KeepThat on GitHub" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-keepthat">
+          <img src="../assets/github.svg" alt=""><span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="rule"></span>Professions · Classic Era &amp; WoW Forever</p>
+        <div class="hero-head">
+          <img class="addon-icon" src="../assets/KeepThat.png" width="64" height="64" alt="">
+          <h1>Know what to hoard.<br><em>Know what to sell.</em></h1>
+        </div>
+        <p class="intro">
+          Spot crafting materials for level 60 endgame recipes and 1–300 profession leveling at a glance.
+          Hold <strong>Shift</strong> on any tooltip to see which recipes need it and how much you own
+          across your characters’ bags, banks, and mailboxes.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" target="_blank" rel="noopener" href="https://www.curseforge.com/projects/1807741">Install on CurseForge</a>
+          <a class="btn primary" target="_blank" rel="noopener" href="https://addons.wago.io/addons/Q6aqVg6W">Install on Wago</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-keepthat"><img src="../assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <div class="cmd-strip">
+          <span>Try the safe preview in game:</span>
+          <code>/kt demo</code>
+          <span>or open settings:</span>
+          <code>/kt</code>
+        </div>
+        <div class="pills">
+          <a class="pill" href="#tooltips">Tooltips &amp; Alt Stock</a>
+          <a class="pill" href="#bags">Bag &amp; Bank Tints</a>
+          <a class="pill" href="#browser">Materials Browser</a>
+          <a class="pill" href="#toasts">Loot Toasts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="workflows-heading">
+      <h2 class="section-head" id="workflows-heading">
+        <span class="rule"></span>Key Player Workflows<span class="rule"></span>
+      </h2>
+
+      <div class="grid">
+        <article class="card collections" id="tooltips">
+          <div class="copy">
+            <span class="label">Hoard vs. Sell at a Glance</span>
+            <h3>Tooltip Tags &amp; Shift Alt Stock</h3>
+            <p>
+              Adds one clean line wherever tooltips appear—bags, bank, merchant, auction house, loot, mail,
+              trade, and chat links. <strong>Purple</strong> marks Endgame recipe materials and <strong>Green</strong>
+              marks 1–300 Leveling guide needs. Hold <strong>Shift</strong> for recipes and per-character stock.
+            </p>
+            <div class="apis">
+              <code>Endgame (Purple)</code>
+              <code>Leveling (Green)</code>
+              <code>Shift Stock Breakdown</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for KeepThat Tooltip and Shift Stock in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Tooltip Tag &amp; Shift Stock Breakdown</span>
+            <span class="slot-desc">Item tooltip showing KeepThat Endgame/Leveling tag expanded with Shift to list recipes and per-character bags, bank, and mail counts.</span>
+            <span class="slot-file">kt/images/tooltip-stock.png</span>
+          </div>
+        </article>
+
+        <article class="card collections" id="bags">
+          <div class="copy">
+            <span class="label">Zero-Clutter Visual Cues</span>
+            <h3>Optional Bag, Bank &amp; Buyback Tints</h3>
+            <p>
+              Lightly tint marked crafting materials right inside Blizzard’s bags, bank, and merchant buyback
+              tab—so you can clear vendor trash quickly without accidentally selling valuable herbs, ore, or
+              essences. Also supports Baganator, Bagnon, and EllesmereUI Bags on WoW Forever.
+            </p>
+            <div class="apis">
+              <code>Blizzard Bags &amp; Bank</code>
+              <code>Merchant Buyback</code>
+              <code>Baganator &amp; Bagnon</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for KeepThat Bag Icon Tints in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Bag &amp; Bank Icon Tints</span>
+            <span class="slot-desc">Open bags beside a merchant showing purple Endgame and green Leveling tints on keeper crafting materials.</span>
+            <span class="slot-file">kt/images/bag-tints.png</span>
+          </div>
+        </article>
+
+        <article class="card charts" id="browser">
+          <div class="copy">
+            <span class="label">Tree · Ledger · Gallery</span>
+            <h3>Materials Browser &amp; Shortage Lists</h3>
+            <p>
+              Browse crafting materials by profession in <strong>Tree</strong>, sort what you still need in
+              <strong>Ledger</strong>, or inspect icons in <strong>Gallery</strong>. On WoW Forever, export
+              missing materials directly to <strong>Auctionator</strong> shopping lists or include
+              <strong>DFL Profession Journal</strong> routes.
+            </p>
+            <div class="apis">
+              <code>/kt find &lt;name&gt;</code>
+              <code>Auctionator Export</code>
+              <code>9 Professions</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for KeepThat Materials Browser in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Materials Browser (Tree / Ledger / Gallery)</span>
+            <span class="slot-desc">KeepThat Materials window filtered by profession showing owned vs. needed counts and recipe detail panel.</span>
+            <span class="slot-file">kt/images/materials-browser.png</span>
+          </div>
+        </article>
+
+        <article class="card trackers" id="toasts">
+          <div class="copy">
+            <span class="label">Instant Loot Feedback</span>
+            <h3>Customizable Loot Toasts &amp; Demo</h3>
+            <p>
+              Turn on non-interactive fade-in toasts when you loot a marked material, with your choice of
+              sound cue, audio channel, scale, opacity, and screen position. Run <code>/kt demo</code> anytime
+              to preview toasts, tooltips, and tints without touching your settings.
+            </p>
+            <div class="apis">
+              <code>/kt demo</code>
+              <code>/kt status stock</code>
+              <code>Custom Sound &amp; Opacity</code>
+            </div>
+          </div>
+          <div class="shot-slot" role="img" aria-label="Placeholder for KeepThat Loot Toast in-game screenshot">
+            <span class="slot-badge">In-Game Screenshot Needed</span>
+            <span class="slot-title">Loot Toast &amp; Settings Preview</span>
+            <span class="slot-desc">Non-interactive loot toast pop-up triggered for a marked endgame material alongside KeepThat settings.</span>
+            <span class="slot-file">kt/images/loot-toast.png</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="highlights">
+        <div class="hi">
+          <h3>Zero-Setup Alt Stock</h3>
+          <p>Tracks bags, banks, and mailboxes across every character on your realm and faction—just log in and open each alt’s bank and mail once.</p>
+        </div>
+        <div class="hi">
+          <h3>9 Professions Covered</h3>
+          <p>Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking, Tailoring, Cooking, First Aid, and Mining smelting.</p>
+        </div>
+        <div class="hi">
+          <h3>Standalone or Integrated</h3>
+          <p>Works completely on its own, and adds optional Auctionator shopping lists, DFL Profession Journal routes, and SellThat locks.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>NullStatBonus · KeepThat (MIT)</span>
+      <span class="footer-links">
+        <a href="../">All Addons</a>
+        <a href="../feedback.html#keepthat">Feedback</a>
+        <a target="_blank" rel="noopener" href="https://github.com/NullStatBonus/wow-keepthat">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
