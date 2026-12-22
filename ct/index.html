@@ -57,7 +57,8 @@
         <div class="pills">
           <a class="pill" href="#card">Guided Step Card</a>
           <a class="pill" href="#tracker">Categories &amp; Auto Evidence</a>
-          <a class="pill" href="#offline">Offline Dual-Client CLI</a>
+          <a class="pill" href="#import">Plan Import</a>
+          <a class="pill" href="#offline">Offline Evidence &amp; CLI</a>
           <a class="pill" href="#visual">Visual Checks &amp; Export</a>
         </div>
       </div>
@@ -84,12 +85,9 @@
               <code>Combat-Safe Run</code>
             </div>
           </div>
-          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Guided Step Card in-game screenshot">
-            <span class="slot-badge">In-Game Screenshot Needed</span>
-            <span class="slot-title">In-Game Checklist Step Card</span>
-            <span class="slot-desc">Active CheckThat step card showing a live test instruction, copyable command, automatic check status, and Pass/Fail controls.</span>
-            <span class="slot-file">ct/images/step-card.png</span>
-          </div>
+          <a class="shot" href="images/step-card.png" target="_blank" rel="noopener">
+            <img src="images/step-card.png" width="1840" height="1108" alt="CheckThat in-game step card showing the automatic Lua error check, progress bar, and Pass, Partial, Fail, Skip, and Undo buttons">
+          </a>
         </article>
 
         <article class="card trackers" id="tracker">
@@ -107,12 +105,29 @@
               <code>Lua Error Capture</code>
             </div>
           </div>
-          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Categories Tracker in-game screenshot">
-            <span class="slot-badge">In-Game Screenshot Needed</span>
-            <span class="slot-title">Categories Tracker &amp; Run Review</span>
-            <span class="slot-desc">Expanded /ct tracker showing category pass/open counts alongside the step results review panel.</span>
-            <span class="slot-file">ct/images/categories-tracker.png</span>
+          <a class="shot" href="images/categories-tracker.png" target="_blank" rel="noopener">
+            <img src="images/categories-tracker.png" width="1840" height="1108" alt="CheckThat Categories tracker listing Setup, Game hooks, Demo, Settings window, and Finish groups with passed checkmarks">
+          </a>
+        </article>
+
+        <article class="card alerts" id="import">
+          <div class="copy">
+            <span class="label">Shareable Test Plans</span>
+            <h3>One-Click Plan Import</h3>
+            <p>
+              Share a single compact <code>!CT1!</code> string with guildmates, testers, or bug reporters—or pick
+              from bundled test plans in the dropdown. Paste into <code>/ct import</code> and start running checks
+              immediately with zero external files required.
+            </p>
+            <div class="apis">
+              <code>!CT1! Strings</code>
+              <code>/ct import</code>
+              <code>Bundled Plans</code>
+            </div>
           </div>
+          <a class="shot" href="images/import-plan.png" target="_blank" rel="noopener">
+            <img src="images/import-plan.png" width="1840" height="1108" alt="CheckThat Import a plan dialog with a pasted !CT1! plan string, Choose a plan dropdown, and Import button">
+          </a>
         </article>
 
         <article class="card check" id="offline">
@@ -130,12 +145,9 @@
               <code>Era + Forever CI</code>
             </div>
           </div>
-          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Offline CLI output screenshot">
-            <span class="slot-badge">Screenshot / Render Needed</span>
-            <span class="slot-title">Offline Dual-Client CLI Report</span>
-            <span class="slot-desc">Terminal output of ct test showing Classic Era vs. WoW Forever pass/fail results and reload persistence checks.</span>
-            <span class="slot-file">ct/images/offline-cli.png</span>
-          </div>
+          <a class="shot" href="images/offline-cli.png" target="_blank" rel="noopener">
+            <img src="images/offline-cli.png" width="1840" height="1108" alt="CheckThat evidence terminal UI showing 15 passing and 2 failing checks across card, evidence, facts, units, and errors categories">
+          </a>
         </article>
 
         <article class="card collections" id="visual">
@@ -153,12 +165,9 @@
               <code>Agent Skills</code>
             </div>
           </div>
-          <div class="shot-slot" role="img" aria-label="Placeholder for CheckThat Visual Review and Export screenshot">
-            <span class="slot-badge">Screenshot / Render Needed</span>
-            <span class="slot-title">Browser Visual Preview &amp; Export</span>
-            <span class="slot-desc">Rendered addon frame verification in Chromium alongside the /ct export results dialog.</span>
-            <span class="slot-file">ct/images/visual-review.png</span>
-          </div>
+          <a class="shot" href="images/visual-review.png" target="_blank" rel="noopener">
+            <img src="images/visual-review.png" width="1840" height="1108" alt="CheckThat Visual review browser playback showing rendered CheckThat Home frame, widget inspector, render checks, and timeline scrubber">
+          </a>
         </article>
       </div>
 
