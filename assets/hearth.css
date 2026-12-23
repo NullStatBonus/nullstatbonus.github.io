@@ -124,6 +124,9 @@ section { scroll-margin-top: 30px }
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: clamp(14px, 1.6vw, 24px);
 }
+#players .addons { display: flex; flex-wrap: wrap }
+#players .addon { flex: 1 1 16rem }
+#players .endgame { --tint: #ff9b79; flex-basis: 100% }
 .vendor { --tint: #73dedb }
 .keep { --tint: #c3a3ff }
 .save { --tint: #ffb275 }
@@ -168,6 +171,10 @@ h3 { font: bold clamp(21px, 1.65vw, 25px)/1.15 var(--serif); letter-spacing: -.0
   justify-content: space-between;
   gap: 10px 14px;
   padding-top: 2px;
+}
+@media (min-width: 861px) {
+  .addon.endgame { grid-template: auto / auto auto 1fr auto }
+  .endgame p, .endgame .card-foot { grid-column: auto; align-self: center; margin-left: 1rem }
 }
 .action { color: var(--tint); gap: 9px }
 .addon:hover .action svg { transform: translateX(5px) }
